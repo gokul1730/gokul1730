@@ -1,6 +1,6 @@
 # Gokularangan S
 
-**Data Analyst | Python · Tableau · SQL · Excel · Power BI**
+**Data Analyst | Python · MySQL · Excel (Advanced) · Power BI · Tableau**
 
 📍 Bengaluru · Open to relocation
 

@@ -8,7 +8,7 @@
 ## Technical Skills
 
 - **Data Analysis:** Python, SQL, Excel, Tableau, Data Cleaning, EDA, Data Visualization
-- **Databases:** SQL, Joins, Aggregations, Window Functions, Stored Procedures, Triggers
+- **Databases:** MySQL, Joins, Aggregations, Window Functions, Stored Procedures, Triggers
 - **Business Intelligence:** Power BI, Power Query, DAX Measures, Tableau
 - **Python Libraries:** NumPy, Pandas, Matplotlib, Seaborn
 - **Statistics:** Probability, Descriptive Statistics, Correlation
